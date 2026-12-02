@@ -1,0 +1,5 @@
+Objective: Understand how model performance can guide feature selection.
+
+•⁠  ⁠Practiced forward selection and backward elimination.
+•⁠  ⁠Learned how Recursive Feature Elimination (RFE) ranks and removes features.
+•⁠  ⁠Explored RFECV, which uses cross-validation to help choose the number of features.
